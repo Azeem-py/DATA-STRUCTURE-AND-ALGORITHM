@@ -1,6 +1,8 @@
 from collections import deque
 
 
+import utils.transport
+import utils.session
 # def search (lines, pattern, history=5):
 #     previous_lines = deque(maxlen=history)
 #     for line in lines:
